@@ -29,3 +29,8 @@ body {
   background: #ddd;
   border: 1px solid #aaa;
 }
+#newBtn {
+    padding: 10px;
+    background-color: blue;
+    color: white;
+}
